@@ -1,1 +1,8 @@
-1.0.0
+{
+  "version": "1.0",
+  "url": "https://github.com/Minuslar62382/FallenNetworkingLauncher/releases/download/v1.0/launcher.jar",
+  "game": {
+    "version": "1.12.2-forge",
+    "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.12.2-14.23.5.2860/forge-1.12.2-14.23.5.2860-installer.jar"
+  }
+}
